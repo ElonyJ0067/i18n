@@ -1,0 +1,150 @@
+---
+id: sponsor
+title: Станьте спонсором WebdriverIO
+---
+
+WebdriverIO, проєкт з відкритим кодом під ліцензією MIT, вільно доступний для використання. Стабільність цієї розширеної екосистеми, а також розробка інноваційних функцій, стали можливими завдяки щедрій фінансовій підтримці наших спонсорів, які значно сприяють підтримці та постійному розвитку проєкту.
+
+## Як стати спонсором​
+Спонсорство можна здійснити через [GitHub Sponsors](https://github.com/sponsors/webdriverio), [Tidelift](enterprise) або [OpenCollective](https://opencollective.com/webdriverio). Рахунки-фактури можна отримати через платіжну систему GitHub. Приймаються як щомісячні регулярні спонсорські внески, так і одноразові пожертвування. Регулярні спонсори мають право на розміщення логотипу, як зазначено в Спонсорських Рівнях.
+
+Якщо у вас є запитання щодо рівнів, логістики оплати чи даних про вплив спонсорства, звертайтеся за адресою [sponsor@webdriver.io](mailto:sponsor@webdriver.io).
+
+Ви також можете завітати до [магазину сувенірів WebdriverIO](https://shop.webdriver.io/), де всі прибутки від покупок будуть повертатися на розвиток проєкту.
+
+## Спонсорування WebdriverIO як бізнес​
+Спонсорство WebdriverIO дає вам чудову видимість через наш веб-сайт (понад 60 тис. переглядів сторінок на місяць) та README проєкту на GitHub. Крім того, підтримка проєктів з відкритим кодом покращує репутацію вашого бренду, що є важливим активом для будь-якої компанії, яка взаємодіє з розробниками.
+
+Якщо ви використовуєте WebdriverIO для тестування продукту, що генерує дохід, з ділової точки зору має сенс спонсорувати розробку WebdriverIO: це гарантує, що проєкт, від якого залежить ваш продукт, залишається здоровим і активно підтримується. Видимість і позитивний імідж бренду в спільноті WebdriverIO також полегшують залучення та набір розробників та інженерів з контролю якості з досвідом роботи з WebdriverIO.
+
+__Примітка:__ Ми не приймаємо пожертви від сайтів азартних ігор, сервісів написання робіт, політичних груп, груп ненависті, сайтів для дорослих або будь-яких інших організацій, які, на нашу думку, не сприяють благу проєкту. Ми не пропонуємо рекламу, ми є проєктом з відкритим кодом, який шукає фінансову підтримку від наших користувачів.
+
+## Спонсорування WebdriverIO як фізична особа​
+Якщо ви є індивідуальним користувачем і насолоджуєтесь продуктивністю використання WebdriverIO, розгляньте можливість пожертвування як знак вдячності - наприклад, купити нам кави. Багато членів нашої команди приймають спонсорство та пожертви через GitHub Sponsors.
+
+Ви також можете спробувати переконати свого роботодавця стати спонсором WebdriverIO як бізнес. Це може бути нелегко, але корпоративне спонсорство зазвичай має набагато більший вплив на стійкість проєктів з відкритим кодом, ніж індивідуальні пожертви, тому ви допоможете нам набагато більше, якщо вам це вдасться.
+
+## Переваги рівнів​
+
+- __💎 Преміум (1000 доларів США/місяць або вище):__
+  - Обмежено двома спонсорами глобально
+  - Ексклюзивне розміщення логотипу у верхній частині головної сторінки webdriver.io (~2,8 тис. унікальних відвідувачів щодня).
+  - Найбільш помітне розміщення логотипу у всіх місцях з рівнів нижче.
+  - Гарантована ексклюзивність мінімум на один рік, протягом якого жоден інший суб'єкт не може "перебити" або замінити їх, забезпечуючи фіксований період партнерства та видимості.
+- __🥇 Золото (500 доларів США/місяць):__
+  - Великий логотип на головній сторінці [webdriver.io](https://webdriver.io/)
+  - Великий логотип у [`README.md`](https://github.com/webdriverio/webdriverio/blob/main/README.md) та [`BACKERS.md`](https://github.com/webdriverio/webdriverio/blob/main/BACKERS.md) репозиторію [`webdriverio/webdriverio`](https://github.com/webdriverio/webdriverio).
+- __🥈 Срібло (250 доларів США/місяць):__
+  - Середній логотип на цій сторінці спонсорів
+  - Середній логотип у [`README.md`](https://github.com/webdriverio/webdriverio/blob/main/README.md) та [`BACKERS.md`](https://github.com/webdriverio/webdriverio/blob/main/BACKERS.md) репозиторію [`webdriverio/webdriverio`](https://github.com/webdriverio/webdriverio).
+- __🥉 Бронза (100 доларів США/місяць):__
+  - Ваше ім'я або логотип компанії (малий) буде розміщено в [`webdriverio/webdriverio`](https://github.com/webdriverio/webdriverio), [`README.md`](https://github.com/webdriverio/webdriverio/blob/main/README.md) та [`BACKERS.md`](https://github.com/webdriverio/webdriverio/blob/main/BACKERS.md) файлах.
+- __🍺 Щедрий спонсор (50 доларів США/місяць):__
+  - Ваше ім'я буде вказано в розділі "Щедрі спонсори" в [`webdriverio/webdriverio`](https://github.com/webdriverio/webdriverio), [`README.md`](https://github.com/webdriverio/webdriverio/blob/main/README.md) та [`BACKERS.md`](https://github.com/webdriverio/webdriverio/blob/main/BACKERS.md) файлах.
+- __☕️ Індивідуальний спонсор (5 доларів США/місяць):__
+  - Ім'я вказано в файлі [`BACKERS.md`](https://github.com/webdriverio/webdriverio/blob/main/BACKERS.md) репозиторію [`webdriverio/webdriverio`](https://github.com/webdriverio/webdriverio).
+
+---
+
+## Поточні спонсори
+
+### 💎 Преміум
+
+<ImageSwitcher
+    lightImageSrc="/img/sponsors/browserstack_black.svg"
+    darkImageSrc="/img/sponsors/browserstack_white.svg"
+    alt="BrowserStack"
+    target="_blank"
+    link="https://www.browserstack.com/automation-webdriverio"
+/>
+
+<br />
+<br />
+
+### 🥇 Золото
+
+<ImageSwitcher
+    lightImageSrc="/img/sponsors/jetify_black.png"
+    darkImageSrc="/img/sponsors/jetify_white.png"
+    alt="Jetify"
+    link="https://www.jetify.com/"
+    width="250"
+    target="_blank"
+    style={{ marginRight: '20px', position: 'relative', top: '8px' }}
+/>
+
+<ImageSwitcher
+    lightImageSrc="/img/sponsors/testmu_ai_black.svg"
+    darkImageSrc="/img/sponsors/testmu_ai_white.svg"
+    alt="TestMu AI (Formerly LambdaTest)"
+    target="_blank"
+    link="https://www.testmuai.com/"
+    width="250"
+/>
+
+Станьте [Золотим Спонсором](https://opencollective.com/webdriverio/contribute/gold-sponsor-26921/checkout?interval=month&amount=500&contributeAs=me).
+
+<br />
+
+### 🥈 Срібло
+
+<ImageSwitcher
+    lightImageSrc="/img/sponsors/testingbot.svg"
+    darkImageSrc="/img/sponsors/testingbot.svg"
+    alt="TestingBot"
+    link="https://testingbot.com/"
+    width="150"
+    target="_blank"
+/>
+
+Станьте [Срібним Спонсором](https://opencollective.com/webdriverio/contribute/silver-sponsor-69223/checkout?interval=month&amount=250&contributeAs=me).
+
+<br />
+
+### 🥉 Бронза
+
+<ImageSwitcher
+    lightImageSrc="/img/sponsors/eslint_black.svg"
+    darkImageSrc="/img/sponsors/eslint_white.svg"
+    alt="Eslint"
+    target="_blank"
+    link="https://eslint.org/"
+    width="150"
+/>
+
+<ImageSwitcher
+    lightImageSrc="/img/sponsors/gridlastic.png"
+    darkImageSrc="/img/sponsors/gridlastic.png"
+    alt="Gridlastic"
+    target="_blank"
+    link="https://www.gridlastic.com/webdriverio.html"
+    width="150"
+/>
+
+Станьте [Бронзовим Спонсором](https://opencollective.com/webdriverio/contribute/bronze-sponsor-69224/checkout?interval=month&amount=100&contributeAs=me).
+
+<br />
+<br />
+
+### 🙇 Видатні колишні спонсори
+
+Ми вдячні за підтримку всіх наших спонсорів! Ось деякі компанії, які підтримували WebdriverIO в минулому.
+
+<ImageSwitcher
+    lightImageSrc="/img/sponsors/saucelabs_black.svg"
+    darkImageSrc="/img/sponsors/saucelabs_white.svg"
+    alt="Sauce Labs"
+    link="https://saucelabs.com/"
+    width="150"
+    target="_blank"
+/>
+
+<ImageSwitcher
+    lightImageSrc="/img/sponsors/route4me.svg"
+    darkImageSrc="/img/sponsors/route4me.svg"
+    alt="Route4Me"
+    link="https://www.route4me.com/"
+    width="250"
+    target="_blank"
+    style={{ marginRight: '20px', position: 'relative', top: '8px' }}
+/>

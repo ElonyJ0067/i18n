@@ -1,0 +1,647 @@
+{
+  "features.realEnvironments": {
+    "message": "تست در محیط‌های واقعی"
+  },
+  "features.realEnvironments.description": {
+    "message": "WebdriverIO به شما امکان می‌دهد در مرورگر واقعی یا دستگاه‌های موبایلی که توسط کاربران شما استفاده می‌شود، تست کنید."
+  },
+  "features.versatile": {
+    "message": "همه‌کاره و پر از ویژگی"
+  },
+  "features.versatile.description": {
+    "message": "از WebdriverIO برای آزمایش کامل e2e یا تست واحد و کامپوننت در مرورگر استفاده کنید."
+  },
+  "features.autoWait": {
+    "message": "انتظار خودکار"
+  },
+  "features.autoWait.description": {
+    "message": "WebdriverIO به طور خودکار منتظر می‌ماند تا عناصر قبل از تعامل با آنها ظاهر شوند."
+  },
+  "features.standards": {
+    "message": "بر اساس استانداردهای وب"
+  },
+  "homepage.features.crossBrowser": {
+    "message": "پشتیبانی از مرورگرهای مختلف از طریق اتوماسیون با {webdriverLink} و {bidiLink}."
+  },
+  "features.mobileSupport": {
+    "message": "پشتیبانی بومی از موبایل"
+  },
+  "homepage.features.mobile": {
+    "message": "WebdriverIO را روی دستگاه‌های موبایل واقعی، تلویزیون‌های هوشمند یا سایر دستگاه‌های اینترنت اشیا از طریق {appiumLink} اجرا کنید."
+  },
+  "features.community": {
+    "message": "جامعه متعهد"
+  },
+  "homepage.features.support": {
+    "message": "اداره یک {supportChannelLink} با بیش از ۸ هزار عضو و یک اکوسیستم غنی از پلاگین‌های نگهداری شده توسط جامعه."
+  },
+  "homepage.createBrowserAnimation": {
+    "message": "ایجاد پروژه WebdriverIO برای خودکارسازی برنامه‌های MacOS"
+  },
+  "homepage.logoCarousel.title": {
+    "message": "چه کسانی از WebdriverIO استفاده می‌کنند؟"
+  },
+  "sponsors.description.openSource": {
+    "message": "\n                ما یک پروژه متن‌باز با تعهد قوی به شفافیت و حاکمیت جامعه هستیم.\n                ما بخشی از {openJsFoundationLink} هستیم که بخشی از {linuxFoundationLink} است. پروژه\n                کاملاً توسط داوطلبان اداره می‌شود و توسط شرکت‌های سرمایه‌گذار که می‌خواهند موفقیت پروژه را ببینند، تأمین مالی می‌شود.\n                تیم پروژه از حمایت سخاوتمندانه این شرکت‌ها سپاسگزار است.\n            "
+  },
+  "sponsors.description.support": {
+    "message": "اگر از WebdriverIO در سازمان خود استفاده می‌کنید، لطفاً حمایت از پروژه را با {becomeASponsor} در نظر بگیرید. این به ما کمک می‌کند تا پروژه را فعال و در حال تکامل نگه داریم."
+  },
+  "homepage.tagline": {
+    "message": "چارچوب آزمون خودکار مرورگر و موبایل نسل بعدی برای Node.js"
+  },
+  "homepage.getStarted": {
+    "message": "شروع کنید"
+  },
+  "homepage.whyWebdriverIO": {
+    "message": "چرا WebdriverIO؟"
+  },
+  "homepage.viewOnGitHub": {
+    "message": "مشاهده در GitHub"
+  },
+  "homepage.watchOnYouTube": {
+    "message": "تماشا در یوتیوب"
+  },
+  "homepage.sponsorSection.sponsoredBy": {
+    "message": "حمایت شده توسط"
+  },
+  "homepage.componentTesting.heading": {
+    "message": "تست E2E و واحد / کامپوننت در مرورگر واقعی!"
+  },
+  "homepage.componentTesting.para1": {
+    "message": "WebdriverIO یک چارچوب {allInOne} برای توسعه برنامه وب شما است. به شما امکان می‌دهد تست‌های کوچک و سبک کامپوننت و همچنین سناریوهای تست e2e را در مرورگر یا روی دستگاه موبایل اجرا کنید. این تضمین می‌کند که آزمایش را در محیطی انجام دهید که {usedBy}."
+  },
+  "homepage.componentTesting.allInOne": {
+    "message": "همه در یک"
+  },
+  "homepage.componentTesting.usedBy": {
+    "message": "توسط کاربران شما استفاده می‌شود"
+  },
+  "homepage.componentTesting.para2": {
+    "message": "با استراتژی‌های انتخاب هوشمند ارائه می‌شود که تعامل با {reactComponents} یا اجرای پرس‌وجوهای انتخاب عمیق با درخت‌های Shadow DOM تودرتو را ساده می‌کند. از آنجا که تعاملات از طریق یک پروتکل اتوماسیون استاندارد انجام می‌شود، تضمین می‌شود که آنها به صورت بومی رفتار می‌کنند و صرفاً با جاوااسکریپت شبیه‌سازی نمی‌شوند."
+  },
+  "homepage.componentTesting.easySetup": {
+    "message": "راه‌اندازی آسان برای تست کامپوننت وب با:"
+  },
+  "homepage.hightlight.createProject": {
+    "message": "در عرض چند ثانیه با WebdriverIO شروع کنید"
+  },
+  "homepage.hightlight.createProject.para1": {
+    "message": "تست‌رانر WebdriverIO با یک رابط خط فرمان ارائه می‌شود که یک ابزار پیکربندی قدرتمند فراهم می‌کند و به شما کمک می‌کند تنظیمات تست خود را در کمتر از یک دقیقه ایجاد کنید. به شما امکان می‌دهد از میان ادغام‌های چارچوب تست موجود انتخاب کنید و به راحتی امکان افزودن تمام پلاگین‌های گزارشگر و سرویس پشتیبانی شده را فراهم می‌کند!"
+  },
+  "homepage.hightlight.createProject.para2": {
+    "message": "با فقط یک دستور ساده می‌توانید یک مجموعه تست کامل راه‌اندازی کنید:"
+  },
+  "homepage.highlight.getStartedOnYouTube": {
+    "message": "شروع به یادگیری بیشتر در مورد WebdriverIO و نحوه شروع کار {youtubeLink}."
+  },
+  "homepage.highlight.getStartedOnYouTube.label;": {
+    "message": "در یوتیوب",
+    "description": "The label for the link to my YouTube"
+  },
+  "homepage.hightlight.watch": {
+    "message": "گفتگوها درباره WebdriverIO را تماشا کنید"
+  },
+  "homepage.highlight.conferenceTalk": {
+    "message": "جامعه پیرامون WebdriverIO به طور فعال در گروه‌های کاربری مختلف یا کنفرانس‌ها درباره موضوعات خاص مربوط به تست خودکار با WebdriverIO صحبت می‌کنند. این گفتگو را در {youtubeLink} توسط {videoAuthor} در {conferenceLink} تماشا کنید."
+  },
+  "homepage.highlight.conferenceTalk.label": {
+    "message": "ویژگی‌های محبوب من در WebdriverIO",
+    "description": "The conference talk title"
+  },
+  "homepage.highlight.youtubeChannels": {
+    "message": "همچنین کانال‌های یوتیوب زیادی با آموزش‌های مفید توسط اعضای جامعه مانند {channelOne}، {channelTwo} یا {channelThree} وجود دارد."
+  },
+  "homepage.hightlight.lighthouse": {
+    "message": "ادغام Google Lighthouse"
+  },
+  "homepage.highlight.devtools": {
+    "message": "WebdriverIO نه تنها اتوماسیون بر اساس پروتکل WebDriver را اجرا می‌کند، بلکه از API‌های بومی مرورگر نیز برای فعال‌سازی ادغام با ابزارهای توسعه‌دهنده محبوب مانند {devtoolsLink} یا {lighthouseLink} استفاده می‌کند. با پلاگین {devtoolsServiceLink} شما به دستوراتی برای تأیید اینکه برنامه شما یک برنامه PWA معتبر است و همچنین دستوراتی برای ثبت معیارهای عملکرد فرانت‌اند مانند `speedIndex` و دیگر موارد دسترسی دارید."
+  },
+  "homepage.hightlight.devtools": {
+    "message": "ادغام با ابزارهای توسعه مانند:"
+  },
+  "until August 2025": {
+    "message": "تا آگوست ۲۰۲۵"
+  },
+  "since July 2024": {
+    "message": "از جولای ۲۰۲۴"
+  },
+  "since February 2022": {
+    "message": "از فوریه ۲۰۲۲"
+  },
+  "since January 2021": {
+    "message": "از ژانویه ۲۰۲۱"
+  },
+  "since December 2019": {
+    "message": "از دسامبر ۲۰۱۹"
+  },
+  "versions.description": {
+    "message": "صفحه نسخه‌های Docusaurus 2 که تمام نسخه‌های مستند سایت را فهرست می‌کند"
+  },
+  "WebdriverIO documentation versions": {
+    "message": "نسخه‌های مستندات WebdriverIO"
+  },
+  "The project team releases new major versions roughly on a yearly cadence. LTS release status is \"long-term support\", which typically guarantees that critical bugs will be fixed for a total of 12 months until a new major release is made.": {
+    "message": "تیم پروژه نسخه‌های اصلی جدید را تقریباً سالانه منتشر می‌کند. وضعیت انتشار LTS به معنی \"پشتیبانی طولانی‌مدت\" است، که معمولاً تضمین می‌کند باگ‌های حیاتی برای مدت ۱۲ ماه تا زمان انتشار نسخه اصلی جدید برطرف می‌شوند."
+  },
+  "Current version (Stable)": {
+    "message": "نسخه فعلی (پایدار)"
+  },
+  "Here you can find the documentation for current released version.": {
+    "message": "در اینجا می‌توانید مستندات نسخه منتشر شده فعلی را پیدا کنید."
+  },
+  "Documentation": {
+    "message": "مستندات"
+  },
+  "Release Notes": {
+    "message": "یادداشت‌های انتشار"
+  },
+  "Past versions": {
+    "message": "نسخه‌های قبلی"
+  },
+  "Here you can find documentation for previous versions of Docusaurus.": {
+    "message": "در اینجا می‌توانید مستندات نسخه‌های قبلی Docusaurus را پیدا کنید."
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "این صفحه خراب شده است.",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "بازگشت به بالا",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "آرشیو",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "آرشیو",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "ناوبری صفحه فهرست وبلاگ",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "مطالب جدیدتر",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "مطالب قدیمی‌تر",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "ناوبری صفحه پست وبلاگ",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "پست جدیدتر",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "پست قدیمی‌تر",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "مشاهده همه برچسب‌ها",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "تغییر بین حالت تاریک و روشن (در حال حاضر {mode})",
+    "description": "The ARIA label for the navbar color mode toggle"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "حالت تاریک",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "حالت روشن",
+    "description": "The name for the light color mode"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "مسیر راهنما",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "۱ مورد|{count} مورد",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "صفحات مستندات",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "قبلی",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "بعدی",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "نسخه: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "این مستندات منتشر نشده برای {siteTitle} نسخه {versionLabel} است.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "این مستندات برای {siteTitle} {versionLabel} است، که دیگر به طور فعال پشتیبانی نمی‌شود.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "برای مستندات به‌روز، {latestVersionLink} ({versionLabel}) را ببینید.",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "آخرین نسخه",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "یک سند برچسب خورده|{count} سند برچسب خورده",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} با \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.common.editThisPage": {
+    "message": "ویرایش این صفحه",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "لینک مستقیم به {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " در {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " توسط {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "آخرین به‌روزرسانی{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.NotFound.title": {
+    "message": "صفحه یافت نشد",
+    "description": "The title of the 404 page"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "نسخه‌ها",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.admonition.caution": {
+    "message": "احتیاط",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "خطر",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "اطلاعات",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "نکته",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "نکته",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "هشدار",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "برچسب‌ها:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "بستن",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "ناوبری پست‌های اخیر وبلاگ",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "تغییر وضعیت بسته‌بندی کلمات",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "کپی شد",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "کپی کد در کلیپ‌بورد",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "کپی",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "گسترش دسته نوار کناری '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "جمع کردن دسته نوار کناری '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "اصلی",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p1": {
+    "message": "نتوانستیم آنچه را که به دنبال آن بودید پیدا کنیم.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "لطفاً با مالک سایتی که شما را به URL اصلی پیوند داده است تماس بگیرید و به آنها اطلاع دهید که پیوندشان شکسته است.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "در این صفحه",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "۱ دقیقه مطالعه|{readingTime} دقیقه مطالعه",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "زبان‌ها",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.blog.post.readMore": {
+    "message": "ادامه مطلب",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "خواندن بیشتر درباره {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "صفحه اصلی",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "جمع کردن نوار کناری",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "جمع کردن نوار کناری",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "نوار کناری مستندات",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← بازگشت به منوی اصلی",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "بستن نوار ناوبری",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "تغییر وضعیت نوار ناوبری",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "گسترش نوار کناری",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "گسترش نوار کناری",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "مشاهده همه {count} نتیجه"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "یک سند پیدا شد|{count} سند پیدا شد",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "نتایج جستجو برای \"{query}\"",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "جستجو در مستندات",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.inputPlaceholder": {
+    "message": "جستجوی خود را اینجا وارد کنید",
+    "description": "The placeholder for search page input"
+  },
+  "theme.SearchPage.inputLabel": {
+    "message": "جستجو",
+    "description": "The ARIA label for search page input"
+  },
+  "theme.SearchPage.algoliaLabel": {
+    "message": "جستجو توسط Algolia",
+    "description": "The ARIA label for Algolia mention"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "نتیجه‌ای یافت نشد",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.SearchPage.fetchingNewResults": {
+    "message": "در حال دریافت نتایج جدید...",
+    "description": "The paragraph for fetching new search results"
+  },
+  "theme.SearchBar.label": {
+    "message": "جستجو",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "theme.SearchModal.searchBox.resetButtonTitle": {
+    "message": "پاک کردن عبارت جستجو",
+    "description": "The label and ARIA label for search box reset button"
+  },
+  "theme.SearchModal.searchBox.cancelButtonText": {
+    "message": "لغو",
+    "description": "The label and ARIA label for search box cancel button"
+  },
+  "theme.SearchModal.startScreen.recentSearchesTitle": {
+    "message": "اخیر",
+    "description": "The title for recent searches"
+  },
+  "theme.SearchModal.startScreen.noRecentSearchesText": {
+    "message": "جستجوی اخیری وجود ندارد",
+    "description": "The text when no recent searches"
+  },
+  "theme.SearchModal.startScreen.saveRecentSearchButtonTitle": {
+    "message": "ذخیره این جستجو",
+    "description": "The label for save recent search button"
+  },
+  "theme.SearchModal.startScreen.removeRecentSearchButtonTitle": {
+    "message": "حذف این جستجو از تاریخچه",
+    "description": "The label for remove recent search button"
+  },
+  "theme.SearchModal.startScreen.favoriteSearchesTitle": {
+    "message": "مورد علاقه",
+    "description": "The title for favorite searches"
+  },
+  "theme.SearchModal.startScreen.removeFavoriteSearchButtonTitle": {
+    "message": "حذف این جستجو از علاقه‌مندی‌ها",
+    "description": "The label for remove favorite search button"
+  },
+  "theme.SearchModal.errorScreen.titleText": {
+    "message": "عدم امکان دریافت نتایج",
+    "description": "The title for error screen of search modal"
+  },
+  "theme.SearchModal.errorScreen.helpText": {
+    "message": "ممکن است بخواهید اتصال شبکه خود را بررسی کنید.",
+    "description": "The help text for error screen of search modal"
+  },
+  "theme.SearchModal.footer.selectText": {
+    "message": "برای انتخاب",
+    "description": "The explanatory text of the action for the enter key"
+  },
+  "theme.SearchModal.footer.selectKeyAriaLabel": {
+    "message": "کلید Enter",
+    "description": "The ARIA label for the Enter key button that makes the selection"
+  },
+  "theme.SearchModal.footer.navigateText": {
+    "message": "برای پیمایش",
+    "description": "The explanatory text of the action for the Arrow up and Arrow down key"
+  },
+  "theme.SearchModal.footer.navigateUpKeyAriaLabel": {
+    "message": "فلش بالا",
+    "description": "The ARIA label for the Arrow up key button that makes the navigation"
+  },
+  "theme.SearchModal.footer.navigateDownKeyAriaLabel": {
+    "message": "فلش پایین",
+    "description": "The ARIA label for the Arrow down key button that makes the navigation"
+  },
+  "theme.SearchModal.footer.closeText": {
+    "message": "برای بستن",
+    "description": "The explanatory text of the action for Escape key"
+  },
+  "theme.SearchModal.footer.closeKeyAriaLabel": {
+    "message": "کلید Escape",
+    "description": "The ARIA label for the Escape key button that close the modal"
+  },
+  "theme.SearchModal.footer.searchByText": {
+    "message": "جستجو توسط",
+    "description": "The text explain that the search is making by Algolia"
+  },
+  "theme.SearchModal.noResultsScreen.noResultsText": {
+    "message": "نتیجه‌ای برای",
+    "description": "The text explains that there are no results for the following search"
+  },
+  "theme.SearchModal.noResultsScreen.suggestedQueryText": {
+    "message": "جستجو برای",
+    "description": "The text for the suggested query when no results are found for the following search"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsText": {
+    "message": "فکر می‌کنید این جستجو باید نتایجی داشته باشد؟",
+    "description": "The text for the question where the user thinks there are missing results"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsLinkText": {
+    "message": "به ما اطلاع دهید.",
+    "description": "The text for the link to report missing results"
+  },
+  "theme.SearchModal.placeholder": {
+    "message": "جستجوی مستندات",
+    "description": "The placeholder of the input of the DocSearch pop-up modal"
+  },
+  "theme.IdealImageMessage.loading": {
+    "message": "در حال بارگذاری...",
+    "description": "When the full-scale image is loading"
+  },
+  "theme.IdealImageMessage.load": {
+    "message": "برای بارگیری کلیک کنید{sizeMessage}",
+    "description": "To prompt users to load the full image. sizeMessage is a parenthesized size figure."
+  },
+  "theme.IdealImageMessage.offline": {
+    "message": "مرورگر شما آفلاین است. تصویر بارگذاری نشد",
+    "description": "When the user is viewing an offline document"
+  },
+  "theme.IdealImageMessage.404error": {
+    "message": "۴۰۴. تصویر یافت نشد",
+    "description": "When the image is not found"
+  },
+  "theme.IdealImageMessage.error": {
+    "message": "خطا. برای بارگذاری مجدد کلیک کنید",
+    "description": "When the image fails to load for unknown error"
+  },
+  "theme.blog.post.plurals": {
+    "message": "یک پست|{count} پست",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} با برچسب \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "نویسندگان",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "مشاهده همه نویسندگان",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "این نویسنده هنوز هیچ پستی ننوشته است.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "صفحه فهرست نشده",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "این صفحه فهرست نشده است. موتورهای جستجو آن را نمایه سازی نمی‌کنند و فقط کاربرانی که لینک مستقیم دارند می‌توانند به آن دسترسی پیدا کنند.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "صفحه پیش‌نویس",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "این صفحه یک پیش‌نویس است. تنها در محیط توسعه قابل مشاهده خواهد بود و از نسخه نهایی حذف می‌شود.",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "تلاش مجدد",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "پرش به محتوای اصلی",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "برچسب‌ها",
+    "description": "The title of the tag list page"
+  },
+  "sponsors.supportChannel": {
+    "message": "کانال پشتیبانی"
+  },
+  "sponsors.title": {
+    "message": "متن‌باز و با حاکمیت باز"
+  },
+  "sponsors.premiumSponsors": {
+    "message": "💎 حامیان ویژه"
+  },
+  "sponsors.goldSponsors": {
+    "message": "🥇 حامیان طلایی"
+  },
+  "sponsors.becomeASponsor": {
+    "message": "تبدیل شدن به حامی"
+  },
+  "contributors.thankYouMessage": {
+    "message": "می‌خواهیم از صمیم قلب از تمام مشارکت‌کنندگانی که کمک کرده‌اند {toolName} به ابزار قدرتمندی که امروز هست تبدیل شود، تشکر کنیم. تعهد و تلاش شما واقعاً قدردانی می‌شود!",
+    "description": "Thank you message for contributors"
+  }
+}

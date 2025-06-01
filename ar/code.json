@@ -1,0 +1,647 @@
+{
+  "features.realEnvironments": {
+    "message": "اختبار في بيئات حقيقية"
+  },
+  "features.realEnvironments.description": {
+    "message": "يتيح لك WebdriverIO الاختبار في متصفحات أو أجهزة محمولة حقيقية يستخدمها المستخدمون."
+  },
+  "features.versatile": {
+    "message": "متعدد الاستخدامات وغني بالمميزات"
+  },
+  "features.versatile.description": {
+    "message": "استخدم WebdriverIO للاختبارات الشاملة من البداية إلى النهاية أو اختبار الوحدات والمكونات في المتصفح."
+  },
+  "features.autoWait": {
+    "message": "انتظار تلقائي"
+  },
+  "features.autoWait.description": {
+    "message": "ينتظر WebdriverIO تلقائيًا ظهور العناصر قبل التفاعل معها."
+  },
+  "features.standards": {
+    "message": "مبني على معايير الويب"
+  },
+  "homepage.features.crossBrowser": {
+    "message": "دعم عبر المتصفحات من خلال الأتمتة عبر {webdriverLink} و {bidiLink}."
+  },
+  "features.mobileSupport": {
+    "message": "دعم المحمول الأصلي"
+  },
+  "homepage.features.mobile": {
+    "message": "قم بتشغيل WebdriverIO على أجهزة محمولة حقيقية أو أجهزة تلفزيون ذكية أو أجهزة إنترنت الأشياء الأخرى من خلال {appiumLink}."
+  },
+  "features.community": {
+    "message": "مجتمع ملتزم"
+  },
+  "homepage.features.support": {
+    "message": "إدارة {supportChannelLink} يضم أكثر من 8 آلاف عضو ونظام بيئي غني من المكونات الإضافية التي يديرها المجتمع."
+  },
+  "homepage.createBrowserAnimation": {
+    "message": "إنشاء مشروع WebdriverIO لأتمتة تطبيقات MacOS"
+  },
+  "homepage.logoCarousel.title": {
+    "message": "من يستخدم WebdriverIO؟"
+  },
+  "sponsors.description.openSource": {
+    "message": "\n                نحن مشروع مفتوح المصدر مع التزام قوي بالشفافية وحوكمة المجتمع.\n                نحن جزء من {openJsFoundationLink} التي تعد جزءًا من {linuxFoundationLink}. يتم إدارة المشروع\n                بالكامل من قبل متطوعين وتموله شركات مستثمرة تريد رؤية نجاح المشروع.\n                فريق المشروع ممتن للرعاية السخية من هذه الشركات.\n            "
+  },
+  "sponsors.description.support": {
+    "message": "إذا كنت تستخدم WebdriverIO داخل منظمتك، فيرجى التفكير في دعم المشروع من خلال {becomeASponsor}. سيساعدنا ذلك في الحفاظ على استمرار المشروع وتطويره."
+  },
+  "homepage.tagline": {
+    "message": "إطار عمل اختبار أتمتة للمتصفح والجوال من الجيل القادم لـ Node.js"
+  },
+  "homepage.getStarted": {
+    "message": "البدء"
+  },
+  "homepage.whyWebdriverIO": {
+    "message": "لماذا WebdriverIO؟"
+  },
+  "homepage.viewOnGitHub": {
+    "message": "عرض على GitHub"
+  },
+  "homepage.watchOnYouTube": {
+    "message": "مشاهدة على يوتيوب"
+  },
+  "homepage.sponsorSection.sponsoredBy": {
+    "message": "برعاية"
+  },
+  "homepage.componentTesting.heading": {
+    "message": "اختبار من البداية إلى النهاية واختبار الوحدات / المكونات في متصفح حقيقي!"
+  },
+  "homepage.componentTesting.para1": {
+    "message": "WebdriverIO هو إطار عمل {allInOne} لتطوير تطبيقات الويب الخاصة بك. يتيح لك تشغيل اختبارات مكونات صغيرة وخفيفة الوزن بالإضافة إلى تشغيل سيناريوهات اختبار شاملة في المتصفح أو على جهاز محمول. هذا يضمن لك إجراء الاختبار في بيئة {usedBy}."
+  },
+  "homepage.componentTesting.allInOne": {
+    "message": "شامل"
+  },
+  "homepage.componentTesting.usedBy": {
+    "message": "يستخدمها المستخدمون"
+  },
+  "homepage.componentTesting.para2": {
+    "message": "يأتي مع استراتيجيات اختيار ذكية تبسط التفاعل مثلاً مع {reactComponents} أو تنفيذ استعلامات محدد عميقة مع أشجار DOM الظلية المتداخلة. نظرًا لأن التفاعلات تحدث من خلال بروتوكول أتمتة موحد، فمن المضمون أنها تتصرف بشكل طبيعي وليست مجرد محاكاة JavaScript."
+  },
+  "homepage.componentTesting.easySetup": {
+    "message": "إعداد سهل لاختبار مكونات الويب مع:"
+  },
+  "homepage.hightlight.createProject": {
+    "message": "ابدأ مع WebdriverIO في ثوانٍ"
+  },
+  "homepage.hightlight.createProject.para1": {
+    "message": "يأتي مشغل اختبار WebdriverIO مع واجهة سطر أوامر توفر أداة تكوين قوية وتساعدك على إنشاء إعداد الاختبار الخاص بك في أقل من دقيقة. يتيح لك اختيار تكاملات إطار العمل للاختبار المتاحة ويسمح بسهولة بإضافة جميع المكونات الإضافية للمراسلين والخدمات المدعومة!"
+  },
+  "homepage.hightlight.createProject.para2": {
+    "message": "بأمر واحد بسيط يمكنك إعداد مجموعة اختبار كاملة:"
+  },
+  "homepage.highlight.getStartedOnYouTube": {
+    "message": "ابدأ في تعلم المزيد حول WebdriverIO وكيفية البدء {youtubeLink}."
+  },
+  "homepage.highlight.getStartedOnYouTube.label;": {
+    "message": "على يوتيوب",
+    "description": "The label for the link to my YouTube"
+  },
+  "homepage.hightlight.watch": {
+    "message": "شاهد محادثات حول WebdriverIO"
+  },
+  "homepage.highlight.conferenceTalk": {
+    "message": "يتحدث المجتمع حول WebdriverIO بنشاط في مجموعات المستخدمين المختلفة أو المؤتمرات حول مواضيع محددة تتعلق بالاختبار الآلي باستخدام WebdriverIO. شاهد هذه المحادثة على {youtubeLink} بواسطة {videoAuthor} في {conferenceLink}."
+  },
+  "homepage.highlight.conferenceTalk.label": {
+    "message": "ميزاتي المفضلة في WebdriverIO",
+    "description": "The conference talk title"
+  },
+  "homepage.highlight.youtubeChannels": {
+    "message": "هناك أيضًا العديد من قنوات يوتيوب مع دروس مفيدة من أعضاء المجتمع مثل {channelOne}، {channelTwo} أو {channelThree}."
+  },
+  "homepage.hightlight.lighthouse": {
+    "message": "تكامل Google Lighthouse"
+  },
+  "homepage.highlight.devtools": {
+    "message": "لا يقوم WebdriverIO بتشغيل الأتمتة فقط بناءً على بروتوكول WebDriver، بل يستفيد أيضًا من واجهات برمجة التطبيقات الأصلية للمتصفح لتمكين التكامل مع أدوات المطور الشائعة مثل {devtoolsLink} أو {lighthouseLink}. مع المكون الإضافي {devtoolsServiceLink}، يمكنك الوصول إلى الأوامر للتحقق مما إذا كان تطبيقك هو تطبيق PWA صالح بالإضافة إلى الأوامر لالتقاط مقاييس أداء الواجهة الأمامية مثل `speedIndex` وغيرها."
+  },
+  "homepage.hightlight.devtools": {
+    "message": "تكامل مع أدوات المطور مثل:"
+  },
+  "until August 2025": {
+    "message": "حتى أغسطس 2025"
+  },
+  "since July 2024": {
+    "message": "منذ يوليو 2024"
+  },
+  "since February 2022": {
+    "message": "منذ فبراير 2022"
+  },
+  "since January 2021": {
+    "message": "منذ يناير 2021"
+  },
+  "since December 2019": {
+    "message": "منذ ديسمبر 2019"
+  },
+  "versions.description": {
+    "message": "صفحة إصدارات Docusaurus 2 تسرد جميع إصدارات الموقع الموثقة"
+  },
+  "WebdriverIO documentation versions": {
+    "message": "إصدارات توثيق WebdriverIO"
+  },
+  "The project team releases new major versions roughly on a yearly cadence. LTS release status is \"long-term support\", which typically guarantees that critical bugs will be fixed for a total of 12 months until a new major release is made.": {
+    "message": "يقوم فريق المشروع بإصدار إصدارات رئيسية جديدة تقريبًا على أساس سنوي. حالة إصدار LTS هي \"دعم طويل الأمد\"، والتي تضمن عادةً أنه سيتم إصلاح الأخطاء الحرجة لمدة إجمالية قدرها 12 شهرًا حتى يتم إصدار إصدار رئيسي جديد."
+  },
+  "Current version (Stable)": {
+    "message": "الإصدار الحالي (مستقر)"
+  },
+  "Here you can find the documentation for current released version.": {
+    "message": "هنا يمكنك العثور على الوثائق للإصدار الحالي المطلق."
+  },
+  "Documentation": {
+    "message": "التوثيق"
+  },
+  "Release Notes": {
+    "message": "ملاحظات الإصدار"
+  },
+  "Past versions": {
+    "message": "الإصدارات السابقة"
+  },
+  "Here you can find documentation for previous versions of Docusaurus.": {
+    "message": "هنا يمكنك العثور على وثائق للإصدارات السابقة من Docusaurus."
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "هذه الصفحة تعطلت.",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "انتقل إلى أعلى",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "الأرشيف",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "الأرشيف",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "التنقل في صفحة قائمة المدونة",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "إدخالات أحدث",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "إدخالات أقدم",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "التنقل في صفحة منشور المدونة",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "منشور أحدث",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "منشور أقدم",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "عرض جميع الوسوم",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "التبديل بين الوضع الداكن والفاتح (حاليًا {mode})",
+    "description": "The ARIA label for the navbar color mode toggle"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "الوضع الداكن",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "الوضع الفاتح",
+    "description": "The name for the light color mode"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "مسارات التنقل",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "عنصر واحد|{count} عناصر",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "صفحات الوثائق",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "السابق",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "التالي",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "الإصدار: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "هذه وثائق غير مصدرة لـ {siteTitle} الإصدار {versionLabel}.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "هذه وثائق {siteTitle} {versionLabel}، وهي لم تعد قيد الصيانة النشطة.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "للحصول على وثائق محدثة، راجع {latestVersionLink} ({versionLabel}).",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "أحدث إصدار",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "وثيقة واحدة موسومة|{count} وثائق موسومة",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} بـ \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.common.editThisPage": {
+    "message": "تحرير هذه الصفحة",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "رابط مباشر إلى {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " في {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " بواسطة {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "آخر تحديث{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.NotFound.title": {
+    "message": "الصفحة غير موجودة",
+    "description": "The title of the 404 page"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "الإصدارات",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.admonition.caution": {
+    "message": "تنبيه",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "خطر",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "معلومات",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "ملاحظة",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "نصيحة",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "تحذير",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "الوسوم:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "إغلاق",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "التنقل في المنشورات الحديثة للمدونة",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "تبديل التفاف النص",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "تم النسخ",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "نسخ الكود إلى الحافظة",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "نسخ",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "توسيع فئة الشريط الجانبي '{label}'",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "طي فئة الشريط الجانبي '{label}'",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "رئيسي",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p1": {
+    "message": "لم نتمكن من العثور على ما كنت تبحث عنه.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "يرجى الاتصال بمالك الموقع الذي ربطك بعنوان URL الأصلي وإخباره أن الرابط الخاص به معطل.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "في هذه الصفحة",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "دقيقة واحدة للقراءة|{readingTime} دقائق للقراءة",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "اللغات",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.blog.post.readMore": {
+    "message": "اقرأ المزيد",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "اقرأ المزيد عن {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "الصفحة الرئيسية",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "طي الشريط الجانبي",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "طي الشريط الجانبي",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "شريط التنقل الجانبي للوثائق",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← العودة إلى القائمة الرئيسية",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "إغلاق شريط التنقل",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "تبديل شريط التنقل",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "توسيع الشريط الجانبي",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "توسيع الشريط الجانبي",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "عرض كل {count} النتائج"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "تم العثور على وثيقة واحدة|تم العثور على {count} وثائق",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "نتائج البحث عن \"{query}\"",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "بحث في الوثائق",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.inputPlaceholder": {
+    "message": "اكتب بحثك هنا",
+    "description": "The placeholder for search page input"
+  },
+  "theme.SearchPage.inputLabel": {
+    "message": "بحث",
+    "description": "The ARIA label for search page input"
+  },
+  "theme.SearchPage.algoliaLabel": {
+    "message": "البحث بواسطة Algolia",
+    "description": "The ARIA label for Algolia mention"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "لم يتم العثور على نتائج",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.SearchPage.fetchingNewResults": {
+    "message": "جارٍ جلب نتائج جديدة...",
+    "description": "The paragraph for fetching new search results"
+  },
+  "theme.SearchBar.label": {
+    "message": "بحث",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "theme.SearchModal.searchBox.resetButtonTitle": {
+    "message": "مسح الاستعلام",
+    "description": "The label and ARIA label for search box reset button"
+  },
+  "theme.SearchModal.searchBox.cancelButtonText": {
+    "message": "إلغاء",
+    "description": "The label and ARIA label for search box cancel button"
+  },
+  "theme.SearchModal.startScreen.recentSearchesTitle": {
+    "message": "الأخيرة",
+    "description": "The title for recent searches"
+  },
+  "theme.SearchModal.startScreen.noRecentSearchesText": {
+    "message": "لا توجد عمليات بحث حديثة",
+    "description": "The text when no recent searches"
+  },
+  "theme.SearchModal.startScreen.saveRecentSearchButtonTitle": {
+    "message": "حفظ هذا البحث",
+    "description": "The label for save recent search button"
+  },
+  "theme.SearchModal.startScreen.removeRecentSearchButtonTitle": {
+    "message": "إزالة هذا البحث من التاريخ",
+    "description": "The label for remove recent search button"
+  },
+  "theme.SearchModal.startScreen.favoriteSearchesTitle": {
+    "message": "المفضلة",
+    "description": "The title for favorite searches"
+  },
+  "theme.SearchModal.startScreen.removeFavoriteSearchButtonTitle": {
+    "message": "إزالة هذا البحث من المفضلة",
+    "description": "The label for remove favorite search button"
+  },
+  "theme.SearchModal.errorScreen.titleText": {
+    "message": "تعذر جلب النتائج",
+    "description": "The title for error screen of search modal"
+  },
+  "theme.SearchModal.errorScreen.helpText": {
+    "message": "قد ترغب في التحقق من اتصالك بالشبكة.",
+    "description": "The help text for error screen of search modal"
+  },
+  "theme.SearchModal.footer.selectText": {
+    "message": "للتحديد",
+    "description": "The explanatory text of the action for the enter key"
+  },
+  "theme.SearchModal.footer.selectKeyAriaLabel": {
+    "message": "مفتاح الإدخال",
+    "description": "The ARIA label for the Enter key button that makes the selection"
+  },
+  "theme.SearchModal.footer.navigateText": {
+    "message": "للتنقل",
+    "description": "The explanatory text of the action for the Arrow up and Arrow down key"
+  },
+  "theme.SearchModal.footer.navigateUpKeyAriaLabel": {
+    "message": "السهم لأعلى",
+    "description": "The ARIA label for the Arrow up key button that makes the navigation"
+  },
+  "theme.SearchModal.footer.navigateDownKeyAriaLabel": {
+    "message": "السهم لأسفل",
+    "description": "The ARIA label for the Arrow down key button that makes the navigation"
+  },
+  "theme.SearchModal.footer.closeText": {
+    "message": "للإغلاق",
+    "description": "The explanatory text of the action for Escape key"
+  },
+  "theme.SearchModal.footer.closeKeyAriaLabel": {
+    "message": "مفتاح الهروب",
+    "description": "The ARIA label for the Escape key button that close the modal"
+  },
+  "theme.SearchModal.footer.searchByText": {
+    "message": "البحث بواسطة",
+    "description": "The text explain that the search is making by Algolia"
+  },
+  "theme.SearchModal.noResultsScreen.noResultsText": {
+    "message": "لا توجد نتائج لـ",
+    "description": "The text explains that there are no results for the following search"
+  },
+  "theme.SearchModal.noResultsScreen.suggestedQueryText": {
+    "message": "جرب البحث عن",
+    "description": "The text for the suggested query when no results are found for the following search"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsText": {
+    "message": "هل تعتقد أنه يجب أن يعرض هذا الاستعلام نتائج؟",
+    "description": "The text for the question where the user thinks there are missing results"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsLinkText": {
+    "message": "أخبرنا.",
+    "description": "The text for the link to report missing results"
+  },
+  "theme.SearchModal.placeholder": {
+    "message": "بحث في الوثائق",
+    "description": "The placeholder of the input of the DocSearch pop-up modal"
+  },
+  "theme.IdealImageMessage.loading": {
+    "message": "جارٍ التحميل...",
+    "description": "When the full-scale image is loading"
+  },
+  "theme.IdealImageMessage.load": {
+    "message": "انقر للتحميل{sizeMessage}",
+    "description": "To prompt users to load the full image. sizeMessage is a parenthesized size figure."
+  },
+  "theme.IdealImageMessage.offline": {
+    "message": "متصفحك غير متصل بالإنترنت. لم يتم تحميل الصورة",
+    "description": "When the user is viewing an offline document"
+  },
+  "theme.IdealImageMessage.404error": {
+    "message": "404. لم يتم العثور على الصورة",
+    "description": "When the image is not found"
+  },
+  "theme.IdealImageMessage.error": {
+    "message": "خطأ. انقر لإعادة التحميل",
+    "description": "When the image fails to load for unknown error"
+  },
+  "theme.blog.post.plurals": {
+    "message": "منشور واحد|{count} منشورات",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} تم وسمها بـ \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "المؤلفون",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "عرض جميع المؤلفين",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "لم يكتب هذا المؤلف أي منشورات بعد.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "صفحة غير مدرجة",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "هذه الصفحة غير مدرجة. لن تفهرسها محركات البحث، ويمكن فقط للمستخدمين الذين لديهم رابط مباشر الوصول إليها.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "صفحة مسودة",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "هذه الصفحة هي مسودة. ستكون مرئية فقط في بيئة التطوير وسيتم استبعادها من بناء الإنتاج.",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "حاول مرة أخرى",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "تخطى إلى المحتوى الرئيسي",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "الوسوم",
+    "description": "The title of the tag list page"
+  },
+  "sponsors.supportChannel": {
+    "message": "قناة الدعم"
+  },
+  "sponsors.title": {
+    "message": "مفتوح المصدر ومفتوح الحوكمة"
+  },
+  "sponsors.premiumSponsors": {
+    "message": "💎 الرعاة المميزون"
+  },
+  "sponsors.goldSponsors": {
+    "message": "🥇 الرعاة الذهبيون"
+  },
+  "sponsors.becomeASponsor": {
+    "message": "أن تصبح راعيًا"
+  },
+  "contributors.thankYouMessage": {
+    "message": "نود أن نعرب عن شكرنا الصادق لجميع المساهمين الذين ساعدوا في جعل {toolName} الأداة القوية التي هي عليه اليوم. نحن نقدر حقًا تفانيكم وجهودكم!",
+    "description": "Thank you message for contributors"
+  }
+}

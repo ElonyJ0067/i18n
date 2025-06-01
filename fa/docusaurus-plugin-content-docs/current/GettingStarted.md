@@ -1,0 +1,190 @@
+---
+id: gettingstarted
+title: شروع کار
+---
+
+به مستندات WebdriverIO خوش آمدید. این به شما کمک خواهد کرد تا سریع شروع کنید. اگر با مشکلاتی مواجه شدید، می‌توانید در [سرور پشتیبانی Discord](https://discord.webdriver.io) ما کمک و پاسخ پیدا کنید یا می‌توانید با ما در [𝕏](https://x.com/webdriverio) تماس بگیرید.
+
+:::info
+این مستندات برای آخرین نسخه (__>=9.x__) WebdriverIO است. اگر هنوز از نسخه قدیمی‌تر استفاده می‌کنید، لطفاً به [وب‌سایت‌های مستندات قدیمی](/versions) مراجعه کنید!
+:::
+
+<LiteYouTubeEmbed
+    id="rA4IFNyW54c"
+    title="Getting Started with WebdriverIO"
+/>
+
+:::tip کانال رسمی یوتیوب 🎥
+
+می‌توانید ویدیوهای بیشتری درباره WebdriverIO در [کانال رسمی یوتیوب](https://youtube.com/@webdriverio) پیدا کنید. حتماً مشترک شوید!
+
+:::
+
+## راه‌اندازی یک پروژه WebdriverIO
+
+برای اضافه کردن یک راه‌اندازی کامل WebdriverIO به یک پروژه موجود یا جدید با استفاده از [WebdriverIO Starter Toolkit](https://www.npmjs.com/package/create-wdio)، اجرا کنید:
+
+اگر در دایرکتوری اصلی یک پروژه موجود هستید، اجرا کنید:
+
+<Tabs
+  defaultValue="npm"
+  values={[
+    {label: 'NPM', value: 'npm'},
+    {label: 'Yarn', value: 'yarn'},
+    {label: 'pnpm', value: 'pnpm'},
+    {label: 'bun', value: 'bun'},
+  ]
+}>
+<TabItem value="npm">
+
+```sh
+npm init wdio@latest .
+```
+
+یا اگر می‌خواهید یک پروژه جدید ایجاد کنید:
+
+```sh
+npm init wdio@latest ./path/to/new/project
+```
+
+</TabItem>
+<TabItem value="yarn">
+
+```sh
+yarn create wdio .
+```
+
+یا اگر می‌خواهید یک پروژه جدید ایجاد کنید:
+
+```sh
+yarn create wdio ./path/to/new/project
+```
+
+</TabItem>
+<TabItem value="pnpm">
+
+```sh
+pnpm create wdio@latest .
+```
+
+یا اگر می‌خواهید یک پروژه جدید ایجاد کنید:
+
+```sh
+pnpm create wdio@latest ./path/to/new/project
+```
+
+</TabItem>
+<TabItem value="bun">
+
+```sh
+bun create wdio@latest .
+```
+
+یا اگر می‌خواهید یک پروژه جدید ایجاد کنید:
+
+```sh
+bun create wdio@latest ./path/to/new/project
+```
+
+</TabItem>
+</Tabs>
+
+این دستور واحد، ابزار CLI WebdriverIO را دانلود می‌کند و یک ویزارد پیکربندی را اجرا می‌کند که به شما در پیکربندی مجموعه آزمایش خود کمک می‌کند.
+
+<CreateProjectAnimation />
+
+ویزارد مجموعه‌ای از سؤالات را مطرح می‌کند که شما را از طریق راه‌اندازی راهنمایی می‌کند. می‌توانید پارامتر `--yes` را ارسال کنید تا یک راه‌اندازی پیش‌فرض را انتخاب کنید که از Mocha با Chrome با استفاده از الگوی [Page Object](https://martinfowler.com/bliki/PageObject.html) استفاده می‌کند.
+
+<Tabs
+  defaultValue="npm"
+  values={[
+    {label: 'NPM', value: 'npm'},
+    {label: 'Yarn', value: 'yarn'},
+    {label: 'pnpm', value: 'pnpm'},
+    {label: 'bun', value: 'bun'},
+  ]
+}>
+<TabItem value="npm">
+
+```sh
+npm init wdio@latest . -- --yes
+```
+
+</TabItem>
+<TabItem value="yarn">
+
+```sh
+yarn create wdio . --yes
+```
+
+</TabItem>
+<TabItem value="pnpm">
+
+```sh
+pnpm create wdio@latest . --yes
+```
+
+</TabItem>
+<TabItem value="bun">
+
+```sh
+bun create wdio@latest . --yes
+```
+
+</TabItem>
+</Tabs>
+
+## نصب CLI به صورت دستی
+
+شما همچنین می‌توانید بسته CLI را به صورت دستی به پروژه خود اضافه کنید از طریق:
+
+```sh
+npm i --save-dev @wdio/cli
+npx wdio --version # prints e.g. `8.13.10`
+
+# run configuration wizard
+npx wdio config
+```
+
+## اجرای آزمایش
+
+می‌توانید مجموعه آزمایش خود را با استفاده از دستور `run` و اشاره به پیکربندی WebdriverIO که تازه ایجاد کرده‌اید، شروع کنید:
+
+```sh
+npx wdio run ./wdio.conf.js
+```
+
+اگر می‌خواهید فایل‌های آزمایش خاصی را اجرا کنید می‌توانید یک پارامتر `--spec` اضافه کنید:
+
+```sh
+npx wdio run ./wdio.conf.js --spec example.e2e.js
+```
+
+یا مجموعه‌ها را در فایل پیکربندی خود تعریف کنید و فقط فایل‌های آزمایش تعریف شده در یک مجموعه را اجرا کنید:
+
+```sh
+npx wdio run ./wdio.conf.js --suite exampleSuiteName
+```
+
+## اجرا در یک اسکریپت
+
+اگر می‌خواهید از WebdriverIO به عنوان یک موتور اتوماسیون در [حالت Standalone](/docs/setuptypes#standalone-mode) در یک اسکریپت Node.JS استفاده کنید، می‌توانید مستقیماً WebdriverIO را نصب کنید و از آن به عنوان یک بسته استفاده کنید، مثلاً برای تهیه یک اسکرین‌شات از یک وب‌سایت:
+
+```js reference useHTTPS
+https://github.com/webdriverio/example-recipes/blob/fc362f2f8dd823d294b9bb5f92bd5991339d4591/getting-started/run-in-script.js#L2-L19
+```
+
+__نکته:__ تمام دستورات WebdriverIO ناهمگام هستند و باید به درستی با استفاده از [`async/await`](https://javascript.info/async-await) مدیریت شوند.
+
+## ضبط آزمایش‌ها
+
+WebdriverIO ابزارهایی برای کمک به شروع کار با ضبط اقدامات آزمایش شما روی صفحه و تولید خودکار اسکریپت‌های آزمایش WebdriverIO ارائه می‌دهد. برای اطلاعات بیشتر به [ضبط آزمایش‌ها با Chrome DevTools Recorder](/docs/record) مراجعه کنید.
+
+## نیازمندی‌های سیستم
+
+شما به [Node.js](http://nodejs.org) نصب شده نیاز خواهید داشت.
+
+- حداقل نسخه v18.20.0 یا بالاتر را نصب کنید زیرا این قدیمی‌ترین نسخه فعال LTS است
+- فقط نسخه‌هایی که LTS هستند یا در آینده LTS خواهند شد به صورت رسمی پشتیبانی می‌شوند
+
+اگر Node در حال حاضر روی سیستم شما نصب نشده است، پیشنهاد می‌کنیم از ابزاری مانند [NVM](https://github.com/creationix/nvm) یا [Volta](https://volta.sh/) برای کمک در مدیریت چندین نسخه فعال Node.js استفاده کنید. NVM یک انتخاب محبوب است، در حالی که Volta نیز جایگزین خوبی است.

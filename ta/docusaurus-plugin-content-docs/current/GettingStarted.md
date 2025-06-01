@@ -1,0 +1,190 @@
+---
+id: gettingstarted
+title: தொடங்குதல்
+---
+
+WebdriverIO ஆவணங்களுக்கு வரவேற்கிறோம். இது உங்களை விரைவாக தொடங்க உதவும். சிக்கல்களை சந்திக்கும் போது, எங்களின் [Discord ஆதரவு சேவையகத்தில்](https://discord.webdriver.io) உதவிகளையும் பதில்களையும் காணலாம் அல்லது எங்களை [𝕏](https://x.com/webdriverio) இல் தொடர்பு கொள்ளலாம்.
+
+:::info
+இவை சமீபத்திய பதிப்பிற்கான ஆவணங்கள் (__>=9.x__) WebdriverIO. நீங்கள் இன்னும் பழைய பதிப்பைப் பயன்படுத்துகிறீர்கள் என்றால், [பழைய ஆவண வலைத்தளங்களைப்](/versions) பார்வையிடவும்!
+:::
+
+<LiteYouTubeEmbed
+    id="rA4IFNyW54c"
+    title="Getting Started with WebdriverIO"
+/>
+
+:::tip அதிகாரப்பூர்வ YouTube சேனல் 🎥
+
+நீங்கள் WebdriverIO பற்றிய மேலும் வீடியோக்களை [அதிகாரப்பூர்வ YouTube சேனலில்](https://youtube.com/@webdriverio) காணலாம். நீங்கள் சந்தாதாரராக இருப்பதை உறுதிசெய்துகொள்ளுங்கள்!
+
+:::
+
+## WebdriverIO அமைப்பை தொடங்குதல்
+
+[WebdriverIO ஸ்டார்டர் டூல்கிட்](https://www.npmjs.com/package/create-wdio) பயன்படுத்தி ஏற்கனவே உள்ள அல்லது புதிய திட்டத்திற்கு முழு WebdriverIO அமைப்பைச் சேர்க்க, பின்வருமாறு இயக்கவும்:
+
+நீங்கள் ஏற்கனவே உள்ள திட்டத்தின் ரூட் டைரக்டரியில் இருந்தால், இயக்கவும்:
+
+<Tabs
+  defaultValue="npm"
+  values={[
+    {label: 'NPM', value: 'npm'},
+    {label: 'Yarn', value: 'yarn'},
+    {label: 'pnpm', value: 'pnpm'},
+    {label: 'bun', value: 'bun'},
+  ]
+}>
+<TabItem value="npm">
+
+```sh
+npm init wdio@latest .
+```
+
+அல்லது நீங்கள் ஒரு புதிய திட்டத்தை உருவாக்க விரும்பினால்:
+
+```sh
+npm init wdio@latest ./path/to/new/project
+```
+
+</TabItem>
+<TabItem value="yarn">
+
+```sh
+yarn create wdio .
+```
+
+அல்லது நீங்கள் ஒரு புதிய திட்டத்தை உருவாக்க விரும்பினால்:
+
+```sh
+yarn create wdio ./path/to/new/project
+```
+
+</TabItem>
+<TabItem value="pnpm">
+
+```sh
+pnpm create wdio@latest .
+```
+
+அல்லது நீங்கள் ஒரு புதிய திட்டத்தை உருவாக்க விரும்பினால்:
+
+```sh
+pnpm create wdio@latest ./path/to/new/project
+```
+
+</TabItem>
+<TabItem value="bun">
+
+```sh
+bun create wdio@latest .
+```
+
+அல்லது நீங்கள் ஒரு புதிய திட்டத்தை உருவாக்க விரும்பினால்:
+
+```sh
+bun create wdio@latest ./path/to/new/project
+```
+
+</TabItem>
+</Tabs>
+
+இந்த ஒற்றை கட்டளை WebdriverIO CLI கருவியைப் பதிவிறக்குகிறது மற்றும் உங்கள் சோதனை தொகுப்பை கட்டமைக்க உதவும் உள்ளமைவு வழிகாட்டியை இயக்குகிறது.
+
+<CreateProjectAnimation />
+
+வழிகாட்டி உங்களை அமைப்பின் வழியாக வழிநடத்தும் ஒரு தொகுப்பு கேள்விகளைக் கேட்கும். நீங்கள் `--yes` அளவுருவை வழங்கி [Page Object](https://martinfowler.com/bliki/PageObject.html) பாணியைப் பயன்படுத்தி Chrome உடன் Mocha ஐப் பயன்படுத்தும் இயல்புநிலை அமைப்பைத் தேர்வுசெய்யலாம்.
+
+<Tabs
+  defaultValue="npm"
+  values={[
+    {label: 'NPM', value: 'npm'},
+    {label: 'Yarn', value: 'yarn'},
+    {label: 'pnpm', value: 'pnpm'},
+    {label: 'bun', value: 'bun'},
+  ]
+}>
+<TabItem value="npm">
+
+```sh
+npm init wdio@latest . -- --yes
+```
+
+</TabItem>
+<TabItem value="yarn">
+
+```sh
+yarn create wdio . --yes
+```
+
+</TabItem>
+<TabItem value="pnpm">
+
+```sh
+pnpm create wdio@latest . --yes
+```
+
+</TabItem>
+<TabItem value="bun">
+
+```sh
+bun create wdio@latest . --yes
+```
+
+</TabItem>
+</Tabs>
+
+## CLI ஐ கைமுறையாக நிறுவுதல்
+
+நீங்கள் CLI பாக்கேஜை உங்கள் திட்டத்தில் கைமுறையாகவும் சேர்க்கலாம்:
+
+```sh
+npm i --save-dev @wdio/cli
+npx wdio --version # prints e.g. `8.13.10`
+
+# run configuration wizard
+npx wdio config
+```
+
+## சோதனை இயக்கவும்
+
+நீங்கள் `run` கட்டளையைப் பயன்படுத்தி மற்றும் நீங்கள் சமீபத்தில் உருவாக்கிய WebdriverIO கான்ஃபிக்கை சுட்டிக்காட்டி உங்கள் சோதனை தொகுப்பைத் தொடங்கலாம்:
+
+```sh
+npx wdio run ./wdio.conf.js
+```
+
+நீங்கள் குறிப்பிட்ட சோதனை கோப்புகளை இயக்க விரும்பினால், `--spec` அளவுருவைச் சேர்க்கலாம்:
+
+```sh
+npx wdio run ./wdio.conf.js --spec example.e2e.js
+```
+
+அல்லது உங்கள் கான்ஃபிக் கோப்பில் சூட்டுகளை வரையறுத்து, சூட்டில் வரையறுக்கப்பட்ட சோதனை கோப்புகளை மட்டும் இயக்கலாம்:
+
+```sh
+npx wdio run ./wdio.conf.js --suite exampleSuiteName
+```
+
+## ஒரு ஸ்கிரிப்டில் இயக்கவும்
+
+[Standalone Mode](/docs/setuptypes#standalone-mode) இல் ஒரு தானியங்கி இயந்திரமாக Node.JS ஸ்கிரிப்டில் WebdriverIO ஐப் பயன்படுத்த விரும்பினால், நீங்கள் WebdriverIO ஐ நேரடியாக நிறுவி அதை ஒரு பாக்கேஜாகப் பயன்படுத்தலாம், எ.கா. ஒரு இணையதளத்தின் ஸ்கிரீன்ஷாட் எடுக்க:
+
+```js reference useHTTPS
+https://github.com/webdriverio/example-recipes/blob/fc362f2f8dd823d294b9bb5f92bd5991339d4591/getting-started/run-in-script.js#L2-L19
+```
+
+__குறிப்பு:__ அனைத்து WebdriverIO கட்டளைகளும் ஒத்திசையற்றவை மற்றும் [`async/await`](https://javascript.info/async-await) பயன்படுத்தி சரியாக கையாளப்பட வேண்டும்.
+
+## சோதனைகளை பதிவுசெய்தல்
+
+திரையில் உங்கள் சோதனை செயல்களைப் பதிவுசெய்து தானாகவே WebdriverIO சோதனை ஸ்கிரிப்டுகளை உருவாக்க WebdriverIO கருவிகளை வழங்குகிறது. மேலும் தகவலுக்கு [Chrome DevTools Recorder உடன் சோதனைகளை பதிவுசெய்தல்](/docs/record) ஐப் பார்க்கவும்.
+
+## கணினி தேவைகள்
+
+உங்களிடம் [Node.js](http://nodejs.org) நிறுவப்பட்டிருக்க வேண்டும்.
+
+- குறைந்தபட்சம் v18.20.0 அல்லது அதற்கு மேற்பட்டதை நிறுவவும், ஏனெனில் இது மிகவும் பழைய செயலில் உள்ள LTS பதிப்பு
+- LTS வெளியீடாக இருக்கும் அல்லது ஆகும் வெளியீடுகள் மட்டுமே அதிகாரப்பூர்வமாக ஆதரிக்கப்படுகின்றன
+
+உங்கள் கணினியில் Node தற்போது நிறுவப்படவில்லை என்றால், பல செயலில் உள்ள Node.js பதிப்புகளை நிர்வகிப்பதற்கு உதவும் [NVM](https://github.com/creationix/nvm) அல்லது [Volta](https://volta.sh/) போன்ற கருவியைப் பயன்படுத்த பரிந்துரைக்கிறோம். NVM ஒரு பிரபலமான தேர்வு, Volta ஒரு நல்ல மாற்றாகும்.

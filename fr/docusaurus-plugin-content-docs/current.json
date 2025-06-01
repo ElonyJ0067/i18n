@@ -1,0 +1,126 @@
+{
+  "version.label": {
+    "message": "Suivant",
+    "description": "The label for version current"
+  },
+  "sidebar.docs.category.Getting Started": {
+    "message": "Pour commencer",
+    "description": "The label for category Getting Started in sidebar docs"
+  },
+  "sidebar.docs.category.Core Concepts": {
+    "message": "Concepts fondamentaux",
+    "description": "The label for category Core Concepts in sidebar docs"
+  },
+  "sidebar.docs.category.Configuration": {
+    "message": "Configuration",
+    "description": "The label for category Configuration in sidebar docs"
+  },
+  "sidebar.docs.category.Guides": {
+    "message": "Guides",
+    "description": "The label for category Guides in sidebar docs"
+  },
+  "sidebar.docs.category.Best Practices": {
+    "message": "Bonnes pratiques",
+    "description": "The label for category Best Practices in sidebar docs"
+  },
+  "sidebar.docs.category.Testrunner": {
+    "message": "Lanceur de tests",
+    "description": "The label for category Testrunner in sidebar docs"
+  },
+  "sidebar.docs.category.Desktop Testing": {
+    "message": "Test sur ordinateur",
+    "description": "The label for category Desktop Testing in sidebar docs"
+  },
+  "sidebar.docs.category.Electron": {
+    "message": "Electron",
+    "description": "The label for category Electron in sidebar docs"
+  },
+  "sidebar.docs.category.Component Testing": {
+    "message": "Test de composants",
+    "description": "The label for category Component Testing in sidebar docs"
+  },
+  "sidebar.docs.category.Framework Setup": {
+    "message": "Configuration du framework",
+    "description": "The label for category Framework Setup in sidebar docs"
+  },
+  "sidebar.docs.category.Extension Testing": {
+    "message": "Test d'extensions",
+    "description": "The label for category Extension Testing in sidebar docs"
+  },
+  "sidebar.docs.category.Accessibility Testing": {
+    "message": "Test d'accessibilité",
+    "description": "The label for category Accessibility Testing in sidebar docs"
+  },
+  "sidebar.docs.category.OCR Testing": {
+    "message": "Test OCR",
+    "description": "The label for category OCR Testing in sidebar docs"
+  },
+  "sidebar.docs.category.Commands": {
+    "message": "Commandes",
+    "description": "The label for category Commands in sidebar docs"
+  },
+  "sidebar.docs.category.Visual Testing": {
+    "message": "Test visuel",
+    "description": "The label for category Visual Testing in sidebar docs"
+  },
+  "sidebar.docs.category.Options": {
+    "message": "Options",
+    "description": "The label for category Options in sidebar docs"
+  },
+  "sidebar.docs.category.Percy": {
+    "message": "Percy",
+    "description": "The label for category Percy in sidebar docs"
+  },
+  "sidebar.docs.category.Migrate": {
+    "message": "Migration",
+    "description": "The label for category Migrate in sidebar docs"
+  },
+  "sidebar.docs.category.Integration": {
+    "message": "Intégration",
+    "description": "The label for category Integration in sidebar docs"
+  },
+  "sidebar.docs.category.Reporter": {
+    "message": "Rapporteur",
+    "description": "The label for category Reporter in sidebar docs"
+  },
+  "sidebar.docs.category.Services": {
+    "message": "Services",
+    "description": "The label for category Services in sidebar docs"
+  },
+  "sidebar.docs.doc.Argos": {
+    "message": "Argos",
+    "description": "The label for the doc item Argos in sidebar docs, linking to the doc visual-testing/argos"
+  },
+  "sidebar.api.category.Protocols": {
+    "message": "Protocoles",
+    "description": "The label for category Protocols in sidebar api"
+  },
+  "sidebar.api.category.browser": {
+    "message": "navigateur",
+    "description": "The label for category browser in sidebar api"
+  },
+  "sidebar.api.category.element": {
+    "message": "élément",
+    "description": "The label for category element in sidebar api"
+  },
+  "sidebar.api.category.mobile": {
+    "message": "mobile",
+    "description": "The label for category mobile in sidebar api"
+  },
+  "sidebar.api.category.mock": {
+    "message": "simulation",
+    "description": "The label for category mock in sidebar api"
+  },
+  "sidebar.api.category.dialog": {
+    "message": "dialogue",
+    "description": "The label for category dialog in sidebar api"
+  },
+  "sidebar.api.category.clock": {
+    "message": "horloge",
+    "description": "The label for category clock in sidebar api"
+  },
+  "sidebar.flowcharts.category.Flowcharts": {
+    "message": "Organigrammes",
+    "description": "The label for category Flowcharts in sidebar flowcharts"
+  }
+}
