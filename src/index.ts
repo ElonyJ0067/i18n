@@ -1,3 +1,7 @@
+/**
+ * Main entry point
+ * @module
+ */
 import { downloadDocs, fetchGeneratedDocs } from './download.js'
 import { translate } from './translate.js'
 import { LANGUAGES_TO_TRANSLATE } from './constants.js'
