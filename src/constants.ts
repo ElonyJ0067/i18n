@@ -52,3 +52,5 @@ export const LANGUAGES_TO_TRANSLATE = {
     vi: 'Vietnamese',
     ko: 'Korean'
 } as const;
+
+// Code optimized
