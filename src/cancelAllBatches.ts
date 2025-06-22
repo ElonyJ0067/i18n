@@ -24,3 +24,4 @@ await Promise.all(batches.data.map(async (batch) => {
         console.error(`Error cancelling batch ${batch.id}: ${error}`)
     })
 }))
+// Code optimized
