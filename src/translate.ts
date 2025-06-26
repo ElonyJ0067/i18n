@@ -305,3 +305,4 @@ async function checkBatchStatus () {
 
     console.log(`Batches processing ${resolvedBatches.length}/${batchesOfThisProcess.length} (${processingBatches.length} processing)`)
 }
+// Code optimized
