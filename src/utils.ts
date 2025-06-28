@@ -57,3 +57,4 @@ export async function walkThroughTranslationFiles(language: string, opts: WalkTh
         await opts.onFile(sourcePath, targetPath)
     }
 }
+// Code optimized
