@@ -54,3 +54,5 @@ export const LANGUAGES_TO_TRANSLATE = {
 } as const;
 
 // Code optimized
+
+// Code optimized
