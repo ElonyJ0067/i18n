@@ -1,62 +1,47 @@
-# i18n
+# I18n
 
 Translation files for the WebdriverIO documentation, including a script that pulls the latest docs from the main repository and runs through a Large Language Model (LLM) to translate them.
 
-## Usage
+## Overview
 
-After cloning this repository, create a `.env` file with the following secret keys required for pulling the source translation and translating them:
+This repository contains source code and documentation for **I18n**.
 
+## Tech Stack
+
+- Node.js
+- JavaScript
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or later) or equivalent runtime
+- Git
+
+### Installation
+
+```bash
+git clone https://github.com/ElonyJ0067/i18n.git
+cd i18n
 ```
-ANTHROPIC_API_KEY=...
-GITHUB_TOKEN=...
-```
 
-Then kick off the translation script:
+### Usage
 
-```sh
-npm start
-```
+See the project documentation and source for usage details.
 
-Note: the script is [caching](/src/cache.json) the translations per language, running it without cache may cost you a lot of LLM usage.
+## Structure
 
-## Supported Languages
+- Source and configuration files in the repository root or standard directories.
+- Follow in-repo docs for project-specific setup.
 
-As noted in [`constants.ts`](/src/constants.ts), we currently translate into the following languages:
+## Contributing
 
-- 🇸🇦 Arabic
-- 🇩🇪 German
-- 🇪🇸 Spanish
-- 🇮🇷 Persian
-- 🇫🇷 French
-- 🇬🇷 Greek
-- 🇮🇳 Hindi
-- 🇮🇹 Italian
-- 🇯🇵 Japanese
-- 🇵🇱 Polish
-- 🇵🇹 Portuguese
-- 🇷🇺 Russian
-- 🇸🇪 Swedish
-- 🇮🇳 Tamil
-- 🇺🇦 Ukrainian
-- 🇨🇳 Chinese!
-- 🇻🇳 Vietnamese
-- KO Korean
+Contributions are welcome. Please open an issue or pull request.
 
-If you like your language supported as well, please raise a PR and add it to [`constants.ts`](/src/constants.ts#L35-L51).
+## License
+
+See the repository for license information.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+---
+*Repository derived from open source; README and tooling added for clarity.*
